@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # DTOs use camelCase Dart fields that map to snake_case JSON keys.
+          field_rename: snake
